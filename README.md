@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi 👋, I'm Asmita Gore
 
 ### 💻 Computer Science Engineering Student | Java Backend Developer

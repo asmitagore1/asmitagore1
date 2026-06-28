@@ -6,7 +6,7 @@
 
 💡 Passionate about Backend Development and Problem Solving.
 
-📫 Email: your-email@example.com
+📫 Email: nikitagore1112@gmail.com
 
 🌐 LinkedIn: https://www.linkedin.com/in/asmita-gore1/
 
@@ -29,7 +29,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
 
 ### Tools
-Git • GitHub • VS Code • IntelliJ IDEA • Postman
+Git • GitHub • VS Code • IntelliJ IDEA • Postman • Claude
 
 ---
 

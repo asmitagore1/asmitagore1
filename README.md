@@ -1,5 +1,7 @@
-#Hi 👋, I'm Asmita 🧑‍💻
+                                                             #Hi 👋, I'm Asmita 🧑‍💻
 
+                                 I am an enthusiastic, ambitious & passionate Web developer, waiting for an opportunity.
+                                               Also Willing to contribute in open source environment.
 ### 💻 Computer Science Engineering Student | Java Backend Developer
 
 🌱 I’m currently learning **Spring Boot, Microservices, Docker, AWS**
